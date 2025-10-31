@@ -1,0 +1,1 @@
+virtual ~Shape() { cout << "Destroying " << name() << endl; }

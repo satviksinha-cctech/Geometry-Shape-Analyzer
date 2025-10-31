@@ -1,0 +1,60 @@
+Objective:
+Design and implement a C++ program that models different geometric shapes (like Circle,
+Rectangle, Triangle), computes their area and perimeter, supports sorting, searching,
+and stack-based undo, and demonstrates all key OOP and memory management concepts.
+
+We will be evaluating problem based on following parameters
+Requirements:
+1. Classes & Objects.
+
+2. Constructor & Destructor
+
+3. Constant & Inline Functions
+
+4. Pointers & References
+
+5. Dynamic Memory Management
+
+6. Operator Overloading:
+
+7. Sorting & Searching:
+
+8. Stack and Data Structures:
+
+9. Object Lifetime Demonstration:
+
+Menu-driven Features:
+1. Add Shape
+2. Display All Shapes
+3. Sort Shapes by Area
+4. Search Shape by Perimeter
+5. Delete a Shape
+6. Undo Last Delete
+7. Exit
+
+
+Example Run:
+----- Geometry Shape Analyzer -----
+1. Add Shape
+2. Display Shapes
+3. Sort by Area
+4. Search by Perimeter
+5. Delete Shape
+6. Undo Last Delete
+7. Exit
+-----------------------------------
+Enter your choice: 1
+
+Choose Shape Type:
+1. Circle
+2. Rectangle
+3. Triangle
+Choice: 1
+Enter radius: 5
+Circle created successfully!
+
+...
+After sorting by area:
+1. Triangle (Area = 12.5)
+2. Circle (Area = 78.5)
+3. Rectangle (Area = 90.0)
